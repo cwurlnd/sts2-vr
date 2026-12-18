@@ -1,0 +1,11 @@
+{
+  "id": "sts2vr",
+  "name": "Slay the Spire 2 VR",
+  "author": "cwurlnd",
+  "description": "First-person OpenXR VR mod. Launch the game with: --rendering-driver vulkan --xr-mode on",
+  "version": "0.1.0",
+  "has_pck": false,
+  "has_dll": true,
+  "affects_gameplay": false,
+  "min_game_version": "0.111.0"
+}

@@ -1,0 +1,7 @@
+bin/
+obj/
+refs/
+dist/
+*.user
+.vs/
+.godot/
